@@ -23,4 +23,5 @@ Yes, when a new a bill is created, the waiter should be able to mark the table f
 ### 8. What payment types do you support?
 We take both cash and all major credit cards. Cash is taken by the waiter and a bill can be marked paid by the waiter. If a credit card is used, the transfer is done with a normal card terminal and the bill is marked as paid.
 ### 9. Do you offer any discounts and if so, do you have client cards or something alike?
-We offer 10% discount to our customers with a client card, which has to be swept before the credit card payment or can be manually deducted by the waiter when cash payment is used.
+We offer 10% discount to our customers with a client card, which has to be swiped before the credit card payment or can be manually deducted by the waiter when cash payment is used.
+### 10.
