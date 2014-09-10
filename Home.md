@@ -6,15 +6,15 @@
 
 # Interviews
 ## Waiter
-** 1. Do clients pay for the order immediately or can the bill be left open? **
+### 1. Do clients pay for the order immediately or can the bill be left open?
 Bills can be left open.
-** 2. Should a bill be reopenable in case a client decides to order something more after paying? ** 
+### 2. Should a bill be reopenable in case a client decides to order something more after paying?
 No, creating a new bill is enough.
-** 3. Do open bills have limits? Can the limit be increased if the client is using an accepted credit card? ** 
+### 3. Do open bills have limits? Can the limit be increased if the client is using an accepted credit card?
 Some restaurants do have limits starting from roughly 100 euros. Some restaurants have no limits whatsoever. In restaurants with limits, limits can be removed from a client if he verifies his credit card.
-** 4. If and how can a bill be divided? ** 
+### 4. If and how can a bill be divided?
 A bill can be split into any number of parts. If 10 beers are on one bill, it can be split into any number of bills from 2 to 10. 
-** 5. Can a single item's bill be divided between multiple customers? ** 
+### 5. Can a single item's bill be divided between multiple customers?
 No, a single item must be paid for by 1 customer.
-** 6. Should a bill be tied to a single waiter? If so, can a bill be transferred from one waiter to another? ** 
+### 6. Should a bill be tied to a single waiter? If so, can a bill be transferred from one waiter to another?
 One bill is tied to a single waiter. In case the waiter is overloaded with work or his or hers shift ends, the bill can be transferred to another waiter's name.
