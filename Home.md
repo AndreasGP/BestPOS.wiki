@@ -25,3 +25,9 @@ We take both cash and all major credit cards. Cash is taken by the waiter and a 
 ### 9. Do you offer any discounts and if so, do you have client cards or something alike?
 We offer 10% discount to our customers with a client card, which has to be swiped before the credit card payment or can be manually deducted by the waiter when cash payment is used.
 ### 10.
+## Head waiter
+### 1.
+## Manager
+### 1.
+## Administrator
+### 1.
