@@ -20,3 +20,5 @@ No, a single item must be paid for by 1 customer.
 One bill is tied to a single waiter. A bill can not be transferred. A waiter must finish their duties before leaving or in some exceptional situations, the bill can be closed and a new one can be opened by another waiter to transfer a customer from one waiter to another.
 ### 7. Should bills be tied to tables?
 Yes, when a new a bill is created, the waiter should be able to mark the table from a visual layout of the restaurant and that table should be tied to this bill. In some cases, a table is not marked at all when customers are just at the bar stands. Tables on active bills should be changeable in case customers need to move for some reason.
+### 8. What payment types do you support?
+We take both cash and all major credit cards. Cash is taken by the waiter and a bill can be marked paid by the waiter. If a credit card is used, the transfer is done with a normal card terminal and the bill is marked as paid.
