@@ -17,4 +17,4 @@ A bill can be split into any number of parts. If 10 beers are on one bill, it ca
 ### 5. Can a single item's bill be divided between multiple customers?
 No, a single item must be paid for by 1 customer.
 ### 6. Should a bill be tied to a single waiter? If so, can a bill be transferred from one waiter to another?
-One bill is tied to a single waiter. In case the waiter is overloaded with work or his or hers shift ends, the bill can be transferred to another waiter's name.
+One bill is tied to a single waiter. A bill can not be transferred. A waiter must finish their duties before leaving or in some exceptional situations, the bill can be closed and a new one can be opened by another waiter to transfer a customer from one waiter to another.
