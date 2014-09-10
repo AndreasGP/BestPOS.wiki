@@ -29,5 +29,6 @@ We offer 10% discount to our customers with a client card, which has to be swipe
 ### 1.
 ## Manager
 ### 1.
+### 1.
 ## Administrator
 ### 1.
