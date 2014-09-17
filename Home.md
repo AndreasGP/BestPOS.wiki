@@ -57,10 +57,12 @@ It should be closed and be overwritten by mine.
 Yes, people sometimes call us to order ahead, we just write it up right now since our system does not let us insert future bills.
 ### 8. How would you like preordering and reservations to work with the new system?
 It would be nice if we could insert them like normal bills but also set a starting time of when they're due and they shouldn't be shown until the time is near. Also it would be really cool if there was a picture of the restaurant with tables and we could click on them to make reservations for some time period.
-### 9.
-### 10.
-### 11.
-### 12.
+### 9. Would you like to see an overview of reservations?
+Yes, there should be a subsection in the service terminal that shows all the reservations and its details.
+### 10. How would you like to send information of the promotions to the clients?
+Right now it's quite annoying to write a seperate e-mail for every advertisment. It would be nice if there was a template or something for that, so it doesn't take that much time.
+### 11. 
+### 12. 
 ### 13.
 ### 14.
 ### 15.
