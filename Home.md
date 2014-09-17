@@ -166,7 +166,7 @@ Overall, we want geographical grouping and also an option to create our own grou
 25. The email template should be editable by head waiters.
 26. Client card system should work the same everywhere, so they're compatible with each other in different countries. 
 27. In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
-28.
+28. Waiters and head waiters should be able to view all future and past reservations on a seperate page.
 29.
 30.
 31.
