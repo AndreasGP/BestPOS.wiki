@@ -6,7 +6,7 @@
 
 # Interviews
 ## Waiter
-### 1. Do clients pay for the order immediately or can the bill be left open?
+### 1. Do clients pay for the bill immediately or can the bill be left open?
 Bills can be left open.
 ### 2. Should a bill be reopenable in case a client decides to order something more after paying?
 No, creating a new bill is enough.
@@ -24,17 +24,17 @@ Yes, when a new a bill is created, the waiter should be able to mark the table f
 We take both cash and all major credit cards. Cash is taken by the waiter and a bill can be marked paid by the waiter. If a credit card is used, the transfer is done with a normal card terminal and the bill is marked as paid.
 ### 9. Do you offer any discounts and if so, do you have client cards or something alike?
 We offer 10% discount to our customers with a client card, which has to be swiped before the credit card payment or can be manually deducted by the waiter when cash payment is used.
-### 10. How can a waiter enter orders? Is there a device for that?
-We usually write up what was ordered on bigger orders, then we use one of the service terminals to create a new bill.
-### 11. Can the orders be seen in a service terminal instantly?
+### 10. How can a waiter enter bills? Is there a device for that?
+We usually write up what was ordered on bigger bills, then we use one of the service terminals to create a new bill.
+### 11. Can the bills be seen in a service terminal instantly?
 Yes, they should be shown on all terminals from creation to deletion.
 ### 12. How do you register yourself with the system when you start or end your shift?
 We have to go to the terminal and disconnect ourselves by pressing End/Start shift.
 ### 13. How do you verify waiters at service terminals?
 We have keycards which we need use for validation.
-### 14. Can an order be cancelled?
-Yes orders can be cancelled with a press of a button.
-### 15. If a client wants to order a dish without some ingredient, what is done to the order?
+### 14. Can a bill be cancelled?
+Yes bills can be cancelled with a press of a button.
+### 15. If a client wants to order a dish without some ingredient, what is done to the bill?
 We can't put the excluded ingredients in the terminal, we just let the chef know what to include/exclude in a dish.
 ### 16. Do you accept both cash and card payment tips?
 Yes we do, a client can choose a sum they want to pay as a tip and it'll be included on their bill, it will later be assigned to the waiter who served the table with a partial house cut.
@@ -53,8 +53,8 @@ It should be closed and be overwritten by mine.
 ### 4. Are there any limitations for one reservation (eg. number of tables/people, time)?
 ### 5. In what terms the reservation can be cancelled?
 ### 6. Are there any benefits with client card other than 10% discount?
-### 7. Can people preorder and make reservations beforehand? If so, how are those orders handled?
-Yes, people sometimes call us to order ahead, we just write it up right now since our system does not let us insert future orders.
+### 7. Can people preorder and make reservations beforehand? If so, how are those bills handled?
+Yes, people sometimes call us to order ahead, we just write it up right now since our system does not let us insert future bills.
 ### 8. How would you like preordering and reservations to work with the new system?
 It would be nice if we could insert them like normal bills but also set a starting time of when they're due and they shouldn't be shown until the time is near. Also it would be really cool if there was a picture of the restaurant with tables and we could click on them to make reservations for some time period.
 ### 9.
