@@ -156,16 +156,16 @@ Overall, we want geographical grouping and also an option to create our own grou
 15. All restaurants should be grouped by default into geographical groups by country, county, city & region.
 16. Head waiter should have a view to add preorders. It should work like creating a bill but a date should be added and it should not be shown until there's only 1-2 hours left to the order.
 17. Head waiters should have a view to reserve tables. They should be able to choose 2 times between which a table is reserved. It should show up on waiter's table view.
-18.When waiters create a bill, they should be able to choose a table to be attached to the bill.
-19.Tables should be attached via a graphical view which shows the layout of the restaurant with tables and tables can be clicked on for quick use.
+18. When waiters create a bill, they should be able to choose a table to be attached to the bill.
+19. Tables should be attached via a graphical view which shows the layout of the restaurant with tables and tables can be clicked on for quick use.
 20. Administrators and managers should have a view to change the layout of the restaurant. They should be able to draw the shape of the building and then place predefined tables along with an unique name for each table.
 21. Bills in waiter service terminals should be colored to show their status. For example red, if the bill is nearing it's limit or has exceeded it, orange, if it has been open for longer than x hours, yellow if it's open and green if it has been paid for.
 22. Everyone should have access to a view which shows previous orders, both cancelled and finished. It should be searchable by order status, price range and date range.
 23.There should be a view for head waiters to enter special promotions with any time range.
 24. There should be an automated process, which runs once a week and sends an email to the patrons of the restaurant with the upcoming daily offers and news based on the information entered by head waiters.
-25.The email template should be editable by head waiters.
-26.Client card system should work the same everywhere, so they're compatible with each other in different countries. 
-27.In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
+25. The email template should be editable by head waiters.
+26. Client card system should work the same everywhere, so they're compatible with each other in different countries. 
+27. In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
 28.
 29.
 30.
@@ -191,7 +191,7 @@ Overall, we want geographical grouping and also an option to create our own grou
 50.
 # 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
-2.New customers should be able to be added quickly within minutes, previously it could have taken up to multiple days.
+2. New customers should be able to be added quickly within minutes, previously it could have taken up to multiple days.
 3.
 4.
 5.
