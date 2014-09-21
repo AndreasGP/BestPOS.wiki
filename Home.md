@@ -50,9 +50,13 @@ I will verify myself at the start of the shift and I will press a button, which 
 ### 2. If another logging cycle is active from a previous head waiter, what should happen?
 It should be closed and be overwritten by mine.
 ### 3. Do you make reservations? if so, how do you receive them?
+Yes we do. People call us, send us email or come here. 
 ### 4. Are there any limitations for one reservation (eg. number of tables/people, time)?
+There are no limits for reservations.
 ### 5. In what terms the reservation can be cancelled?
+Reservations of more than three tables must be cancelled before the day of reservation.
 ### 6. Are there any benefits with client card other than 10% discount?
+Currently no.
 ### 7. Can people preorder and make reservations beforehand? If so, how are those bills handled?
 Yes, people sometimes call us to order ahead, we just write it up right now since our system does not let us insert future bills.
 ### 8. How would you like preordering and reservations to work with the new system?
@@ -168,8 +172,8 @@ Overall, we want geographical grouping and also an option to create our own grou
 25. The email template should be editable by head waiters.
 26. Client card system should work the same everywhere, so they're compatible with each other in different countries. 
 27. In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
-28. Waiters and head waiters should be able to view all future and past reservations on a seperate page.
-29.
+28. Waiters and head waiters should be able to view all future and past reservations on a separate page.
+29. Cash register logs should be sortable by date and by the name of responsible waiter.
 30.
 31.
 32.
