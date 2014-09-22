@@ -148,7 +148,8 @@ Yes, that is very important to us, we want to know what is selling well and what
 Other than the normal client card, no.
 ### 18. Have you ever had the need to give another employee access to one specific page but without upgrading his account?
 Yes it has happened a few times, but our current system does not support it.
-### 19.
+### 19. What software do your terminals mainly use?
+Some run on Windows XP and 7, some run on Linux.
 ### 20.
 # 50 Functionality requirements
 1. Service terminal web user interface (WebUI from now) should have a header bar with tabs - one for overview of open bills, one per active waiter and one for order history.
@@ -200,13 +201,13 @@ Yes it has happened a few times, but our current system does not support it.
 47. When stock of something is going low, managers and head waiters should be notified about it.
 48. There should be small wireless remotes which can be tied to a waiter and can be given to customers with a bill so they can rate their service from 1 to 10.
 49. Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
-50. Administrators should be able to give users special permissions to access certain pages
+50. Administrators should be able to give users special permissions to access certain pages, it should work by simply ticking a checkbox at an employee profile.
 ## 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
 2. New customers should be able to be added quickly within minutes, previously it could have taken up to multiple days.
 3. Must prevent concurrent modification of data by multiple employees at once during busy hours.
 4. If the software crashes, it should be easily and quickly rebootable.
-5. 
+5. The system should run on both Windows and Linux.
 ## 5 usability requirements
 1. There should be a waiter's user interface for each restaurant which can be open at the same time at multiple locations and updated real time.
 2. The waiter's interface should be simple and very fast to use since they are very busy.
