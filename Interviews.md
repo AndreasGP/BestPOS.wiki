@@ -62,9 +62,11 @@ Yes, there should be a subsection in the service terminal that shows all the res
 Right now it's quite annoying to write a separate e-mail for every advertisement. It would be nice if there was a template or something for that, so it doesn't take that much time.
 ### 11. When waiters withdraw or deposit cash into the register, is it recorded, who withdrew/deposited?
 No it's not, but we would like to have that function with our new system.
-### 12. 
-### 13.
-### 14.
+### 12. Are you also in charge of making sure waiters keep their schedule?
+Yes I am, I make the weekly timetables for them.
+### 13. How does the timetable work currently?
+We have a blackboard in a room in the back and we write it down there as a table.
+### 14. 
 ### 15.
 ### 16.
 ### 17.
@@ -104,7 +106,8 @@ Of course.
 Well, we just keep an eye on the storage room and make sure nothing runs out, though it would be nice if storage amounts would be automatically increased and deducted based on completed bills and warehouse orders.
 ### 16. I understand accidents do happen and the amounts of materials won't be exact, how should this be handled?
 It would be nice if I could also manually change the quantities of materials in case automation goes off-track.
-### 17.
+### 17. Regarding customer feedback, how would you like the new system to work?
+It would be cool if clients could anonymously leave feedback for each waiter, like for example with their bill, a waiter also brings a small electronic device with a voting scale from 1 to 10 and the customer can rate the service.
 ### 18.
 ### 19.
 ### 20.
@@ -125,7 +128,8 @@ We import the data from the spreadsheet into our database and add the correspond
 We get emails from the managers with requests to add and remove employees and then we add them to the database through a simple form.
 ### 8. Should managers be able to add employees on their own?
 Yes but we haven't found a way to enable that functionality yet, we only found a way to let all managers access all restaurants but that's not what we want.
-### 9.
+### 9. Do you also want per employee records and if so, what do you want from them exactly?
+Yes we do, it would be nice if we could see how many hours they have worked in some time period and how many bills they have opened and closed.
 ### 10. Why do the client cards take so long to make?
 The information of a customer is sent to our headquarters and each card is made with the customer's name on it and sent to the corresponding restaurant. It is quite costly and we would like to replace that with nameless cards which can be handed out after filling the form.
 ### 11. So currently there is no way to add a customer to the database from a restaurant?
@@ -138,9 +142,12 @@ Yes, we want our client cards to work in all the restaurants in all the countrie
 Yes, currently the goods are ordered by each manager by email but that means they have to also forward the emails to us and we have to manually enter all the information to our database to keep track of goods orders.
 ### 15. You said you also want reports about groups of restaurants. How are the restaurants going to be grouped?
 Overall, we want geographical grouping and also an option to create our own groups.
-### 16. 
-### 17.
-### 18.
+### 16. Would you also like to have records of what products are selling the most in each restaurant?
+Yes, that is very important to us, we want to know what is selling well and what we should change.
+### 17. Do the restaurants offer any discounts to the employees?
+Other than the normal client card, no.
+### 18. Have you ever had the need to give another employee access to one specific page but without upgrading his account?
+Yes it has happened a few times, but our current system does not support it.
 ### 19.
 ### 20.
 # 50 Functionality requirements
@@ -191,18 +198,19 @@ Overall, we want geographical grouping and also an option to create our own grou
 45. Materials should be added to the storage automatically based on completed warehouse orders.
 46. Managers should be able to manually edit the warehouse situation in case automated deduction and adding are starting to go offtrack.
 47. When stock of something is going low, managers and head waiters should be notified about it.
-48.
-49.
-50.
+48. There should be small wireless remotes which can be tied to a waiter and can be given to customers with a bill so they can rate their service from 1 to 10.
+49. Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
+50. Administrators should be able to give users special permissions to access certain pages
 # 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
 2. New customers should be able to be added quickly within minutes, previously it could have taken up to multiple days.
-3.
-4.
-5.
+3. Must prevent concurrent modification of data by multiple employees at once during busy hours.
+4. If the software crashes, it should be easily and quickly rebootable.
+5. 
 # 5 usability requirements
 1. There should be a waiter's user interface for each restaurant which can be open at the same time at multiple locations and updated real time.
 2. The waiter's interface should be simple and very fast to use since they are very busy.
 3. Each restaurant manager should be able to edit employee records of their restaurant instantly via company's web page, which they can't do right now.
-4.
-5.
+4. It's important for the management to know how each restaurant is doing so the new PoS must be able to generate detailed reports about sales and most popular products.
+5. If a mistake is made during editing/creating a bill, the mistake needs to be fixable in less than a minute.
+6. The end product should be straight-forward and easy to learn so the company can deploy it quickly.
