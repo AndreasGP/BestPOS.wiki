@@ -98,9 +98,12 @@ The messages should be automated and send information about our special promotio
 No, there is nothing and it all needs to be added from scratch. I think it should be our head waiter's job to keep the advertisements up to date and correct.
 ### 13. Do you have your special promotions stored in your PoS or are they only on paper in the restaurants?
 We write them down on a big blackboard in our restaurant and we also try to insert them online, but sometimes the head waiter forgets to do that. At least that's what he says, actually the inserting is really annoying he might just be avoiding it.
-### 14.
-### 15.
-### 16.
+### 14. When employees log their hours, should overtime be included in the reports?
+Of course.
+### 15. How do you keep track of what you have in the storage?
+Well, we just keep an eye on the storage room and make sure nothing runs out, though it would be nice if storage amounts would be automatically increased and deducted based on completed bills and warehouse orders.
+### 16. I understand accidents do happen and the amounts of materials won't be exact, how should this be handled?
+It would be nice if I could also manually change the quantities of materials in case automation goes off-track.
 ### 17.
 ### 18.
 ### 19.
@@ -183,11 +186,11 @@ Overall, we want geographical grouping and also an option to create our own grou
 40. When a new restaurant is added, there should also be options to mark down which products the restaurant will be offering from a graphical list of existing products.
 41. Managers and administrators should be able to add new products to the restaurants. The view for it should have fields for item name, amount, a picture and price(can differ before restaurants).
 42. Managers should be able to manage existing products to change their price, picture and quantities.
-43.
-44.
-45.
-46.
-47.
+43. Managers and head waiters should have a view where they can see the current storage situation, showing how much of what materials they have etc.
+44. Materials should be deducted from the storage automatically based on completed bills.
+45. Materials should be added to the storage automatically based on completed warehouse orders.
+46. Managers should be able to manually edit the warehouse situation in case automated deduction and adding are starting to go offtrack.
+47. When stock of something is going low, managers and head waiters should be notified about it.
 48.
 49.
 50.
