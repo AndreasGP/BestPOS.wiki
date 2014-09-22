@@ -201,13 +201,13 @@ Yes it has happened a few times, but our current system does not support it.
 48. There should be small wireless remotes which can be tied to a waiter and can be given to customers with a bill so they can rate their service from 1 to 10.
 49. Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
 50. Administrators should be able to give users special permissions to access certain pages
-# 5 performance requirements
+## 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
 2. New customers should be able to be added quickly within minutes, previously it could have taken up to multiple days.
 3. Must prevent concurrent modification of data by multiple employees at once during busy hours.
 4. If the software crashes, it should be easily and quickly rebootable.
 5. 
-# 5 usability requirements
+## 5 usability requirements
 1. There should be a waiter's user interface for each restaurant which can be open at the same time at multiple locations and updated real time.
 2. The waiter's interface should be simple and very fast to use since they are very busy.
 3. Each restaurant manager should be able to edit employee records of their restaurant instantly via company's web page, which they can't do right now.
