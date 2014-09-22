@@ -25,7 +25,7 @@ Yes, they should be shown on all terminals from creation to deletion.
 ### 12. How do you register yourself with the system when you start or end your shift?
 We have to go to the terminal and disconnect ourselves by pressing End/Start shift.
 ### 13. How do you verify waiters at service terminals?
-We have keycards which we need use for validation.
+We have keycards which we use for validation.
 ### 14. Can a bill be cancelled?
 Yes bills can be cancelled with a press of a button.
 ### 15. If a client wants to order a dish without some ingredient, what is done to the bill?
@@ -160,10 +160,10 @@ Overall, we want geographical grouping and also an option to create our own grou
 17. Head waiters should have a view to reserve tables. They should be able to choose 2 times between which a table is reserved. It should show up on waiter's table view.
 18. When waiters create a bill, they should be able to choose a table to be attached to the bill.
 19. Tables should be attached via a graphical view which shows the layout of the restaurant with tables and tables can be clicked on for quick use.
-20. Administrators and managers should have a view to change the layout of the restaurant. They should be able to draw the shape of the building and then place predefined tables along with an unique name for each table.
+20. Administrators and managers should have a view to change the layout of the restaurant. They should be able to draw the shape of the building and then place predefined tables along with an unique name for each table or something alike.
 21. Bills in waiter service terminals should be colored to show their status. For example red, if the bill is nearing it's limit or has exceeded it, orange, if it has been open for longer than x hours, yellow if it's open and green if it has been paid for.
 22. Everyone should have access to a view which shows previous orders, both cancelled and finished. It should be searchable by order status, price range and date range.
-23.There should be a view for head waiters to enter special promotions with any time range.
+23.There should be a view for head waiters to enter special promotions, which should include the selection of an item, new price and time period.
 24. There should be an automated process, which runs once a week and sends an email to the patrons of the restaurant with the upcoming daily offers and news based on the information entered by head waiters.
 25. The email template should be editable by head waiters.
 26. Client card system should work the same everywhere, so they're compatible with each other in different countries. 
@@ -171,18 +171,18 @@ Overall, we want geographical grouping and also an option to create our own grou
 28. Waiters and head waiters should be able to view all future and past reservations on a separate page.
 29. Cash register logs should be sortable by date and by the name of responsible waiter.
 30. Waiters should be able to mark a meal delivered once it has been taken to a table.
-31.
-32.
-33.
-34.
-35.
-36.
-37.
-38.
-39.
-40.
-41.
-42.
+31. When a new bill is being made, waiters should be able to also enter a date and time for the bill, which can be in the future and will serve as a reservation.
+32. Bills made with date in the future should not be shown until the future date is less than a few hours away.
+33. Waiters should have a view to choose a table from the restaurant layout to see if there are any active bills on the table and to set it to a 'reserved' status for some time period to make reservations.
+34. Waiters should be able to easily split a bill into multiple bills. There should be a view where the bill contents are shown as a list and the items can be dragged to another tab to split the bill into multiple bills.
+35. All employees should have a view, where they can see all the people who're currently at work(registered shift with their keycards).
+36. All items on a bill should have an option to be set to 'delivered' status to mark items which have been delivered to customers.
+37. Manager of each restaurant should be able to add new employees to the restaurant database using a nice view.
+38. Administrators should be able to edit all employee and manager records for all the restaurants using a nice view.
+39. When a new restaurant is opened, administrators should have a form to add the new restaurant to the system. The form should have all the generic info such as the restaurant location, manager, size and the layout.
+40. When a new restaurant is added, there should also be options to mark down which products the restaurant will be offering from a graphical list of existing products.
+41. Managers and administrators should be able to add new products to the restaurants. The view for it should have fields for item name, amount, a picture and price(can differ before restaurants).
+42. Managers should be able to manage existing products to change their price, picture and quantities.
 43.
 44.
 45.
