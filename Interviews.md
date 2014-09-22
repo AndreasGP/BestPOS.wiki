@@ -32,12 +32,13 @@ Yes bills can be cancelled with a press of a button.
 We can't put the excluded ingredients in the terminal, we just let the chef know what to include/exclude in a dish.
 ### 16. Do you accept both cash and card payment tips?
 Yes we do, a client can choose a sum they want to pay as a tip and it'll be included on their bill, it will later be assigned to the waiter who served the table with a partial house cut.
-### 17. Is the service terminal connected to the kitchen?
-Yes, chefs can see what has been ordered. Also, waiters can see if the order is ready.
-### 18. Should it be seen from the service terminal if the order has been delivered to the customer?
+### 17. How is service terminal connected to the kitchen?
+Chefs can see what has been ordered. Also, waiters can see if an order is ready.
+### 18. Can it be seen from the service terminal if the order has been delivered to the customer?
 No, waiters have to keep track on their own.
-### 19. 
-### 20.
+### 19. How do you handle cash payments?
+We carry change with us in a belt bag. Once our shift ends, belt gets full or we need more change, we go deposit or withdraw cash from the main terminal.
+### 20. 
 ## Head waiter
 ### 1. How should cash register logging work?
 I will verify myself at the start of the shift and I will press a button, which will start logging from that point.
@@ -58,8 +59,9 @@ It would be nice if we could insert them like normal bills but also set a starti
 ### 9. Would you like to see an overview of reservations?
 Yes, there should be a subsection in the service terminal that shows all the reservations and its details.
 ### 10. How would you like to send information of the promotions to the clients?
-Right now it's quite annoying to write a seperate e-mail for every advertisment. It would be nice if there was a template or something for that, so it doesn't take that much time.
-### 11. 
+Right now it's quite annoying to write a separate e-mail for every advertisement. It would be nice if there was a template or something for that, so it doesn't take that much time.
+### 11. When waiters withdraw or deposit cash into the register, is it recorded, who withdrew/deposited?
+No it's not, but we would like to have that function with our new system.
 ### 12. 
 ### 13.
 ### 14.
@@ -168,7 +170,7 @@ Overall, we want geographical grouping and also an option to create our own grou
 27. In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
 28. Waiters and head waiters should be able to view all future and past reservations on a separate page.
 29. Cash register logs should be sortable by date and by the name of responsible waiter.
-30.
+30. Waiters should be able to mark a meal delivered once it has been taken to a table.
 31.
 32.
 33.
