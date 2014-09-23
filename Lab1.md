@@ -85,7 +85,8 @@ Yes, it would be easier for me to calculate paychecks.
 Yes, every month I create a spreadsheet of our payments history.
 ### 19. Has it ever happened that due to something unexpected you have had to let someone else take your user role?
 Yes, I have been sick a few times and it has been hard to find a replacement for the mean time since the waiters don't have access to the features that I do.
-### 20.
+### 20. If the recorded register state does not match the actual cash in the register, what should happen?
+I should be able to make a report describing the difference and stating where it came from.
 ## Manager
 ### 1. How does your customer feedback system work currently?
 At the moment, customers are asked for direct feedback by the waiters or they can give their feedback at the counter. 
@@ -201,6 +202,8 @@ Waiters should be able to easily split a bill into multiple bills. There should 
 When a head waiter accesses the WebUI, he should be able to record the initial state of registers and the closing state of registers.
 
 Cash register logs should be sortable by date and by the name of responsible waiter.
+
+Head waiter should be able to generate reports if register states don't match up.
 
 Head waiter should have a view to add preorders. It should work like creating a bill but a date should be added and it should not be shown until there's only 1-2 hours left to the order.
 
