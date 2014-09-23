@@ -165,56 +165,56 @@ Yes it has happened a few times, but our current system does not support it.
 Some run on Windows XP and 7, some run on Linux.
 ### 20. 
 # 50 Functionality requirements
-1. Service terminal web user interface (WebUI from now) should have a header bar with tabs - one for overview of open bills, one per active waiter and one for order history.
-2. WebUI overview should show each active bill and when clicked on, it should take the user to a more detailed view with ordered items, waiter's name and table.
-3. WebUI waiter view should require verification of the employee with a wireless card reader.
-4. In the waiter view, the waiter's bills can be marked closed and new bills can be opened.
-5. When a new bill is opened, a list of items with images and short codes should be shown to let waiters quickly add items to a bill with quantities.
-6. Items should be able to be removed from a bill by pressing a X button and edited by double tapping on the item.
-7. When a bill is about to be closed or deleted, a modal window should ask the user for confirmation to make sure it was intentional.
-8. When a head waiter accesses the WebUI, he should be able to record the initial state of registers and the closing state of registers.
-9. When a bill is created/edited/closed, it should be logged and stored in an internal database.
-10. Waiters should be able to add or remove ingredients from order items.
-11. Each item in the menu should have entries in another database table listing it's ingredients so we can display those to the waiter to let them easily remove ingredients from a dish order.
-12. Waiters should be able to add new customers to the database and each restaurant should have a client card terminal which can write data to a card so new client cards can be given out quickly.
-13. Managers should have a page to order goods from warehouses. They should be able to pick items from a graphical list and enter the quantity of the item they need and when they press submit, it should be sent to the supplier immediately.
-14. Administrators should be able to group restaurants together into custom groups using an interface which allows drag and drop of restaurants for ease of use.
-15. All restaurants should be grouped by default into geographical groups by country, county, city & region.
-16. Head waiter should have a view to add preorders. It should work like creating a bill but a date should be added and it should not be shown until there's only 1-2 hours left to the order.
-17. Head waiters should have a view to reserve tables. They should be able to choose 2 times between which a table is reserved. It should show up on waiter's table view.
-18. When waiters create a bill, they should be able to choose a table to be attached to the bill.
-19. Tables should be attached via a graphical view which shows the layout of the restaurant with tables and tables can be clicked on for quick use.
-20. Administrators and managers should have a view to change the layout of the restaurant. They should be able to draw the shape of the building and then place predefined tables along with an unique name for each table or something alike.
-21. Bills in waiter service terminals should be colored to show their status. For example red, if the bill is nearing it's limit or has exceeded it, orange, if it has been open for longer than x hours, yellow if it's open and green if it has been paid for.
-22. Everyone should have access to a view which shows previous orders, both cancelled and finished. It should be searchable by order status, price range and date range.
-23. There should be a view for head waiters to enter special promotions, which should include the selection of an item, new price and time period.
-24. There should be an automated process, which runs once a week and sends an email to the patrons of the restaurant with the upcoming daily offers and news based on the information entered by head waiters.
-25. The email template should be editable by head waiters.
-26. Client card system should work the same everywhere, so they're compatible with each other in different countries. 
-27. In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
-28. Waiters and head waiters should be able to view all future and past reservations on a separate page.
-29. Cash register logs should be sortable by date and by the name of responsible waiter.
-30. Waiters should be able to mark a meal delivered once it has been taken to a table.
-31. When a new bill is being made, waiters should be able to also enter a date and time for the bill, which can be in the future and will serve as a reservation.
-32. Bills made with date in the future should not be shown until the future date is less than a few hours away.
-33. Waiters should have a view to choose a table from the restaurant layout to see if there are any active bills on the table and to set it to a 'reserved' status for some time period to make reservations.
-34. Waiters should be able to easily split a bill into multiple bills. There should be a view where the bill contents are shown as a list and the items can be dragged to another tab to split the bill into multiple bills.
-35. All employees should have a view, where they can see all the people who're currently at work(registered shift with their keycards).
-36. All items on a bill should have an option to be set to 'delivered' status to mark items which have been delivered to customers.
-37. Manager of each restaurant should be able to add new employees to the restaurant database using a nice view.
-38. Administrators should be able to edit all employee and manager records for all the restaurants using a nice view.
-39. When a new restaurant is opened, administrators should have a form to add the new restaurant to the system. The form should have all the generic info such as the restaurant location, manager, size and the layout.
-40. When a new restaurant is added, there should also be options to mark down which products the restaurant will be offering from a graphical list of existing products.
-41. Managers and administrators should be able to add new products to the restaurants. The view for it should have fields for item name, amount, a picture and price(can differ before restaurants).
-42. Managers should be able to manage existing products to change their price, picture and quantities.
-43. Managers and head waiters should have a view where they can see the current storage situation, showing how much of what materials they have etc.
-44. Materials should be deducted from the storage automatically based on completed bills.
-45. Materials should be added to the storage automatically based on completed warehouse orders.
-46. Managers should be able to manually edit the warehouse situation in case automated deduction and adding are starting to go offtrack.
-47. When stock of something is going low, managers and head waiters should be notified about it.
-48. There should be small wireless remotes which can be tied to a waiter and can be given to customers with a bill so they can rate their service from 1 to 10.
-49. Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
-50. Administrators should be able to give users special permissions to access certain pages, it should work by simply ticking a checkbox at an employee profile.
+Service terminal web user interface (WebUI from now) should have a header bar with tabs - one for overview of open bills, one per active waiter and one for order history.
+Everyone should have access to a view which shows previous orders, both cancelled and finished. It should be searchable by order status, price range and date range.
+WebUI overview should show each active bill and when clicked on, it should take the user to a more detailed view with ordered items, waiter's name and table.
+In the waiter view, the waiter's bills can be marked closed and new bills can be opened.
+When a bill is created/edited/closed, it should be logged and stored in an internal database.
+When a new bill is opened, a list of items with images and short codes should be shown to let waiters quickly add items to a bill with quantities.
+When waiters create a bill, they should be able to choose a table to be attached to the bill.
+When a new bill is being made, waiters should be able to also enter a date and time for the bill, which can be in the future and will serve as a reservation.
+When a bill is about to be closed or deleted, a modal window should ask the user for confirmation to make sure it was intentional.
+Items should be able to be removed from a bill by pressing a X button and edited by double tapping on the item.
+All items on a bill should have an option to be set to 'delivered' status to mark items which have been delivered to customers.
+Bills in waiter service terminals should be colored to show their status. For example red, if the bill is nearing it's limit or has exceeded it, orange, if it has been open for longer than x hours, yellow if it's open and green if it has been paid for.
+Bills made with date in the future should not be shown until the future date is less than a few hours away.
+Waiters should be able to easily split a bill into multiple bills. There should be a view where the bill contents are shown as a list and the items can be dragged to another tab to split the bill into multiple bills.
+When a head waiter accesses the WebUI, he should be able to record the initial state of registers and the closing state of registers.
+Cash register logs should be sortable by date and by the name of responsible waiter.
+Head waiter should have a view to add preorders. It should work like creating a bill but a date should be added and it should not be shown until there's only 1-2 hours left to the order.
+Head waiters should have a view to reserve tables. They should be able to choose 2 times between which a table is reserved. It should show up on waiter's table view.
+There should be a view for head waiters to enter special promotions, which should include the selection of an item, new price and time period.
+There should be an automated process, which runs once a week and sends an email to the patrons of the restaurant with the upcoming daily offers and news based on the information entered by head waiters.
+The email template should be editable by head waiters.
+Waiters should be able to add or remove ingredients from order items.
+Each item in the menu should have entries in another database table listing it's ingredients so we can display those to the waiter to let them easily remove ingredients from a dish order.
+Waiters should have a view to choose a table from the restaurant layout to see if there are any active bills on the table and to set it to a 'reserved' status for some time period to make reservations.
+Waiters and head waiters should be able to view all future and past reservations on a separate page.
+Waiters should be able to mark a meal delivered once it has been taken to a table.
+Waiters should be able to add new customers to the database and each restaurant should have a client card terminal which can write data to a card so new client cards can be given out quickly.
+Client card system should work the same everywhere, so they're compatible with each other in different countries. 
+In some countries, client cards should be able to be put their client cards on cards like the id-card or generic client cards, so the clients don't have to carry so many cards with them.
+There should be small wireless remotes which can be tied to a waiter and can be given to customers with a bill so they can rate their service from 1 to 10.
+Managers should have a page to order goods from warehouses. They should be able to pick items from a graphical list and enter the quantity of the item they need and when they press submit, it should be sent to the supplier immediately.
+Manager of each restaurant should be able to add new employees to the restaurant database using a nice view.
+Managers should be able to manage existing products to change their price, picture and quantities.
+Managers should be able to manually edit the warehouse situation in case automated deduction and adding are starting to go offtrack.
+WebUI waiter view should require verification of the employee with a wireless card reader.
+All employees should have a view, where they can see all the people who're currently at work(registered shift with their keycards).
+Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
+Administrators should be able to edit all employee and manager records for all the restaurants using a nice view.
+Administrators should be able to give users special permissions to access certain pages, it should work by simply ticking a checkbox at an employee profile.
+Administrators should be able to group restaurants together into custom groups using an interface which allows drag and drop of restaurants for ease of use.
+All restaurants should be grouped by default into geographical groups by country, county, city & region.
+When a new restaurant is opened, administrators should have a form to add the new restaurant to the system. The form should have all the generic info such as the restaurant location, manager, size and the layout.
+When a new restaurant is added, there should also be options to mark down which products the restaurant will be offering from a graphical list of existing products.
+Tables should be attached via a graphical view which shows the layout of the restaurant with tables and tables can be clicked on for quick use.
+Administrators and managers should have a view to change the layout of the restaurant. They should be able to draw the shape of the building and then place predefined tables along with an unique name for each table or something alike.
+Managers and administrators should be able to add new products to the restaurants. The view for it should have fields for item name, amount, a picture and price(can differ before restaurants).
+Materials should be deducted from the storage automatically based on completed bills.
+Materials should be added to the storage automatically based on completed warehouse orders.
+When stock of something is going low, managers and head waiters should be notified about it.
+Managers and head waiters should have a view where they can see the current storage situation, showing how much of what materials they have etc.
 
 # 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
