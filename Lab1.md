@@ -14,32 +14,32 @@ No, a single item must be paid for by 1 customer.
 One bill is tied to a single waiter. A bill can not be transferred. A waiter must finish their duties before leaving or in some exceptional situations, the bill can be closed and a new one can be opened by another waiter to transfer a customer from one waiter to another.
 ### 7. Should bills be tied to tables?
 Yes, when a new a bill is created, the waiter should be able to mark the table from a visual layout of the restaurant and that table should be tied to this bill. In some cases, a table is not marked at all when customers are just at the bar stands. Tables on active bills should be changeable in case customers need to move for some reason.
-### 8. What payment types do you support?
-We take both cash and all major credit cards. Cash is taken by the waiter and a bill can be marked paid by the waiter. If a credit card is used, the transfer is done with a normal card terminal and the bill is marked as paid.
-### 9. Do you offer any discounts and if so, do you have client cards or something alike?
-We offer 10% discount to our customers with a client card, which has to be swiped before the credit card payment or can be manually deducted by the waiter when cash payment is used.
-### 10. How can a waiter enter bills? Is there a device for that?
+### 8. How can a waiter enter bills? Is there a device for that?
 We usually write up what was ordered on bigger bills, then we use one of the service terminals to create a new bill.
-### 11. Can the bills be seen in a service terminal instantly?
+### 9. Can the bills be seen in a service terminal instantly?
 Yes, they should be shown on all terminals from creation to deletion.
-### 12. How do you register yourself with the system when you start or end your shift?
-We have to go to the terminal and disconnect ourselves by pressing End/Start shift.
-### 13. How do you verify waiters at service terminals?
-We have keycards which we use for validation.
-### 14. Can a bill be cancelled?
+### 10. Can a bill be cancelled?
 Yes bills can be cancelled with a press of a button.
-### 15. If a client wants to order a dish without some ingredient, what is done to the bill?
-We can't put the excluded ingredients in the terminal, we just let the chef know what to include/exclude in a dish.
-### 16. Do you accept both cash and card payment tips?
-Yes we do, a client can choose a sum they want to pay as a tip and it'll be included on their bill, it will later be assigned to the waiter who served the table with a partial house cut.
-### 17. How is service terminal connected to the kitchen?
-Chefs can see what has been ordered. Also, waiters can see if an order is ready.
-### 18. Can it be seen from the service terminal if the order has been delivered to the customer?
-No, waiters have to keep track on their own.
-### 19. How do you handle cash payments?
-We carry change with us in a belt bag. Once our shift ends, belt gets full or we need more change, we go deposit or withdraw cash from the main terminal.
-### 20. Is the tax included in the bill?
+### 11. Is the tax included in the bill?
 Yes, tax must be shown on the bill.
+### 12. What payment types do you support?
+We take both cash and all major credit cards. Cash is taken by the waiter and a bill can be marked paid by the waiter. If a credit card is used, the transfer is done with a normal card terminal and the bill is marked as paid.
+### 13. How do you handle cash payments?
+We carry change with us in a belt bag. Once our shift ends, belt gets full or we need more change, we go deposit or withdraw cash from the main terminal.
+### 14. Do you accept both cash and card payment tips?
+Yes we do, a client can choose a sum they want to pay as a tip and it'll be included on their bill, it will later be assigned to the waiter who served the table with a partial house cut.
+### 15. Do you offer any discounts and if so, do you have client cards or something alike?
+We offer 10% discount to our customers with a client card, which has to be swiped before the credit card payment or can be manually deducted by the waiter when cash payment is used.
+### 16. If a client wants to order a dish without some ingredient, what is done to the bill?
+We can't put the excluded ingredients in the terminal, we just let the chef know what to include/exclude in a dish.
+### 17. Can it be seen from the service terminal if the order has been delivered to the customer?
+No, waiters have to keep track on their own.
+### 18. How is service terminal connected to the kitchen?
+Chefs can see what has been ordered. Also, waiters can see if an order is ready.
+### 19. How do you register yourself with the system when you start or end your shift?
+We have to go to the terminal and disconnect ourselves by pressing End/Start shift.
+### 20. How do you verify waiters at service terminals?
+We have keycards which we use for validation.
 ## Head waiter
 ### 1. How should cash register logging work?
 I will verify myself at the start of the shift and I will press a button, which will start logging from that point.
