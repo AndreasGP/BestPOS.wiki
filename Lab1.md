@@ -67,10 +67,14 @@ No it's not, but we would like to have that function with our new system.
 Yes I am, I make the weekly timetables for them.
 ### 13. How does the timetable work currently?
 We have a blackboard in a room in the back and we write it down there as a table.
-### 14. 
-### 15.
-### 16.
-### 17.
+### 14. Would you like to have an overview of the timetable in the service terminal?
+Yes, it would be convenient.
+### 15. Is the weekly timetable final or should it be possible to change it?
+It would be best if i could change it afterwards.
+### 16. Should there be a view for actual working hours and overtime in the service terminal?
+Yes, it would be easier for me to calculate paychecks.
+### 17. Would you like to have an automatic system to put the timetable together or would you like to do it manually?
+
 ### 18.
 ### 19.
 ### 20.
