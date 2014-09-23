@@ -1,3 +1,10 @@
+# User groups
+### Waiter
+### Head waiter
+### Cook
+### Manager
+### Company administration
+
 # Interviews
 ## Waiter
 ### 1. Do clients pay for the bill immediately or can the bill be left open?
