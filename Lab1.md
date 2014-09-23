@@ -203,6 +203,8 @@ Head waiter should have a view to add preorders. It should work like creating a 
 
 Head waiters should have a view to reserve tables. They should be able to choose 2 times between which a table is reserved. It should show up on waiter's table view.
 
+Head waiters and managers should be able to transfer their roles to other employees temporarily. This should be definitely logged.
+
 There should be a view for head waiters to enter special promotions, which should include the selection of an item, new price and time period.
 
 There should be an automated process, which runs once a week and sends an email to the patrons of the restaurant with the upcoming daily offers and news based on the information entered by head waiters.
@@ -267,7 +269,6 @@ When stock of something is going low, managers and head waiters should be notifi
 
 Managers and head waiters should have a view where they can see the current storage situation, showing how much of what materials they have etc.
 
-Head waiters and managers should be able to transfer their roles to other employees temporarily. This should be definitely logged.
 
 # 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
@@ -283,3 +284,4 @@ Head waiters and managers should be able to transfer their roles to other employ
 4. It's important for the management to know how each restaurant is doing so the new PoS must be able to generate detailed reports about sales and most popular products.
 5. If a mistake is made during editing/creating a bill, the mistake needs to be fixable in less than a minute.
 6. The end product should be straight-forward and easy to learn so the company can deploy it quickly.
+7. The system should support multiple languages.
