@@ -2,6 +2,6 @@
 
 ## Team members
 Andreas Sepp(AndreasGP)<p>
-Triinu Liis Kelder(triinuliis7)
-Martin Salus(sall384)
+Triinu Liis Kelder(triinuliis7)<p>
+Martin Salus(sall384)<p>
 Kristjan Perli(kristjanP94)
