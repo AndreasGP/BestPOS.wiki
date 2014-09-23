@@ -80,40 +80,40 @@ Yes, it would be easier for me to calculate paychecks.
 ### 19.
 ### 20.
 ## Manager
-### 1. When calculating bonuses for waiters, do you give everyone bonus depending on monthly income or ones amount of service?
-A bonus is paid independently to everyone according to their customer's feedback.
-### 2. How does your customer feedback system work currently?
+### 1. How does your customer feedback system work currently?
 At the moment, customers are asked for direct feedback by the waiters or they can give their feedback at the counter. 
-### 3. Do you order goods from company central warehouse or you get them from local providers?
-We get some goods locally while some are delivered from our two central warehouses.
-### 4. How do you send out the orders to order goods?
-At the moment we communicate with them via email, but it would be nice to have a webpage with a form to choose which items we need and the quantities we need.
-### 5. Should tips be logged too?
-Cash tips are not logged, however tips with card payments are included in our logs.
-### 6.  When a new employee is hired, how is he added to the system?
-I have to send the system administrator an email with the employee information who will enter them for me.
-### 7. When an employee leaves, how is he removed from the system?
-I usually send an email to the administrators and they remove the employee from the database within a few days.
-### 8. When bonuses are calculated, how are they given to the employees?
-I do the bonus calculations and then create an excel spreadsheet with names and numbers at the end of each month and then send it to the company management, who handle the rest.
-### 9. The waiter I interviewed said that you have client cards. How are those given?
-Customers are given a paper form which they fill out with their information and they are given a card within a few days. 
-### 10. How do you plan on sending advertisements to patrons?
-Well, we get their information from the client card signup forms and we want to send them weekly emails and text messages with our offers.
-### 11. How should that work - will it be a custom letter each time or should it be generated based on daily offers or something alike?
-The messages should be automated and send information about our special promotions which are inserted into our system beforehand. We would also like a nice interface to edit the emails in case the need for it arises.
-### 12. So currently there is no advertisement system at all? Who should be in charge of the advertisements?
-No, there is nothing and it all needs to be added from scratch. I think it should be our head waiter's job to keep the advertisements up to date and correct.
-### 13. Do you have your special promotions stored in your PoS or are they only on paper in the restaurants?
-We write them down on a big blackboard in our restaurant and we also try to insert them online, but sometimes the head waiter forgets to do that. At least that's what he says, actually the inserting is really annoying he might just be avoiding it.
-### 14. When employees log their hours, should overtime be included in the reports?
-Of course.
-### 15. How do you keep track of what you have in the storage?
-Well, we just keep an eye on the storage room and make sure nothing runs out, though it would be nice if storage amounts would be automatically increased and deducted based on completed bills and warehouse orders.
-### 16. I understand accidents do happen and the amounts of materials won't be exact, how should this be handled?
-It would be nice if I could also manually change the quantities of materials in case automation goes off-track.
-### 17. Regarding customer feedback, how would you like the new system to work?
+### 2. Regarding customer feedback, how would you like the new system to work?
 It would be cool if clients could anonymously leave feedback for each waiter, like for example with their bill, a waiter also brings a small electronic device with a voting scale from 1 to 10 and the customer can rate the service.
+### 3. The waiter I interviewed said that you have client cards. How are those given?
+Customers are given a paper form which they fill out with their information and they are given a card within a few days. 
+### 4. How do you plan on sending advertisements to patrons?
+Well, we get their information from the client card signup forms and we want to send them weekly emails and text messages with our offers.
+### 5. How should that work - will it be a custom letter each time or should it be generated based on daily offers or something alike?
+The messages should be automated and send information about our special promotions which are inserted into our system beforehand. We would also like a nice interface to edit the emails in case the need for it arises.
+### 6. So currently there is no advertisement system at all? Who should be in charge of the advertisements?
+No, there is nothing and it all needs to be added from scratch. I think it should be our head waiter's job to keep the advertisements up to date and correct.
+### 7. Should tips be logged too?
+Cash tips are not logged, however tips with card payments are included in our logs.
+### 8. When calculating bonuses for waiters, do you give everyone bonus depending on monthly income or ones amount of service?
+A bonus is paid independently to everyone according to their customer's feedback.
+### 9. When bonuses are calculated, how are they given to the employees?
+I do the bonus calculations and then create an excel spreadsheet with names and numbers at the end of each month and then send it to the company management, who handle the rest.
+### 10. Do you have your special promotions stored in your PoS or are they only on paper in the restaurants?
+We write them down on a big blackboard in our restaurant and we also try to insert them online, but sometimes the head waiter forgets to do that. At least that's what he says, actually the inserting is really annoying he might just be avoiding it.
+### 11. When employees log their hours, should overtime be included in the reports?
+Of course.
+### 12.  When a new employee is hired, how is he added to the system?
+I have to send the system administrator an email with the employee information who will enter them for me.
+### 13. When an employee leaves, how is he removed from the system?
+I usually send an email to the administrators and they remove the employee from the database within a few days.
+### 14. Do you order goods from company central warehouse or you get them from local providers?
+We get some goods locally while some are delivered from our two central warehouses.
+### 15. How do you send out the orders to order goods?
+At the moment we communicate with them via email, but it would be nice to have a webpage with a form to choose which items we need and the quantities we need.
+### 16. How do you keep track of what you have in the storage?
+Well, we just keep an eye on the storage room and make sure nothing runs out, though it would be nice if storage amounts would be automatically increased and deducted based on completed bills and warehouse orders.
+### 17. I understand accidents do happen and the amounts of materials won't be exact, how should this be handled?
+It would be nice if I could also manually change the quantities of materials in case automation goes off-track.
 ### 18.
 ### 19.
 ### 20.
