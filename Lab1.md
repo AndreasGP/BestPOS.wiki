@@ -125,7 +125,8 @@ It would be nice if I could also manually change the quantities of materials in 
 Other than the normal client card, no.
 ### 19. Do you need daily reports on employee performance? If so, what should it contain?
 Yes, that would be nice, i would like to see how long they worked and how many tables they served
-### 20.
+### 20. How many people do you have using the system concurrently and how many active bills are there on average?
+We have up to 20 people using it simultaneously and there can be easily over 100 active bills on a busy night.
 ## Administrator
 ### 1. What kind of data do you need about each restaurant?
 We need to be able to see reports of costs and expenses per restaurant or area by any time period.
