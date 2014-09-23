@@ -81,10 +81,10 @@ It would be best if i could change it afterwards.
 ### 16. Should there be a view for actual working hours and overtime in the service terminal?
 Yes, it would be easier for me to calculate paychecks.
 ### 17. Would you like to have an automatic system to put the timetable together or would you like to do it manually?
-
-
-### 18.
-### 19.
+### 18. Do you create any reports yourself?
+Yes, every month I create a spreadsheet of our payments history.
+### 19. Has it ever happened that due to something unexpected you have had to let someone else take your user role?
+Yes, I have been sick a few times and it has been hard to find a replacement for the mean time since the waiters don't have access to the features that I do.
 ### 20.
 ## Manager
 ### 1. How does your customer feedback system work currently?
@@ -163,7 +163,8 @@ Yes but we haven't found a way to enable that functionality yet, we only found a
 Yes it has happened a few times, but our current system does not support it.
 ### 19. What operating systems do your terminals mainly use?
 Some run on Windows XP and 7, some run on Linux.
-### 20. 
+### 20. Which languages should the system support?
+We'll need estonian, latvian, lithuanian, english, russian, swedish, finnish and norwegian.
 # 50 Functionality requirements
 
 Service terminal web user interface (WebUI from now) should have a header bar with tabs - one for overview of open bills, one per active waiter and one for order history.
@@ -266,7 +267,7 @@ When stock of something is going low, managers and head waiters should be notifi
 
 Managers and head waiters should have a view where they can see the current storage situation, showing how much of what materials they have etc.
 
-
+Head waiters and managers should be able to transfer their roles to other employees temporarily. This should be definitely logged.
 
 # 5 performance requirements
 1. Waiter's interface should be responsive as in giving instant feedback on actions leaving the chances of errors happening to the smallest possible on busy restaurant days.
