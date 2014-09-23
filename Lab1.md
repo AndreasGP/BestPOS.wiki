@@ -175,7 +175,7 @@ Some run on Windows XP and 7, some run on Linux.
 20. Administrators and managers should have a view to change the layout of the restaurant. They should be able to draw the shape of the building and then place predefined tables along with an unique name for each table or something alike.
 21. Bills in waiter service terminals should be colored to show their status. For example red, if the bill is nearing it's limit or has exceeded it, orange, if it has been open for longer than x hours, yellow if it's open and green if it has been paid for.
 22. Everyone should have access to a view which shows previous orders, both cancelled and finished. It should be searchable by order status, price range and date range.
-23.There should be a view for head waiters to enter special promotions, which should include the selection of an item, new price and time period.
+23. There should be a view for head waiters to enter special promotions, which should include the selection of an item, new price and time period.
 24. There should be an automated process, which runs once a week and sends an email to the patrons of the restaurant with the upcoming daily offers and news based on the information entered by head waiters.
 25. The email template should be editable by head waiters.
 26. Client card system should work the same everywhere, so they're compatible with each other in different countries. 
