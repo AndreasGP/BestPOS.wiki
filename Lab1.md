@@ -122,36 +122,36 @@ It would be nice if I could also manually change the quantities of materials in 
 We need to be able to see reports of costs and expenses per restaurant or area by any time period.
 ### 2. What type of reports do you need? Should it be an interactive table with search functionality with an export option or are you looking for something different?
 That is exactly what we're looking for.
-### 3.  Is the payment system the same in different countries?
-As far as we know, the differences are small and we'll have to get back to you on that later on.
-### 4. What are the key differences between restaurants in the countries you operate in?
+### 3. What are the key differences between restaurants in the countries you operate in?
 The prices and menus differ a lot, some restaurants policies differ a bit.
-### 5. When a new restaurant is going to be opened, how do you currently insert it into your system?
+### 4. When a new restaurant is going to be opened, how do you currently insert it into your system?
 Our current system gives us a form with fields related to the restaurant, however we want it to have more options such as the information of products that the new restaurant will be offering and it also lacks the fields to input opening hours.
-### 6. What do you do with the data you get from restaurant managements regarding monthly bonuses?
-We import the data from the spreadsheet into our database and add the corresponding sums to employee salaries every month.
-### 7. How do you remove and add employees to restaurants?
-We get emails from the managers with requests to add and remove employees and then we add them to the database through a simple form.
-### 8. Should managers be able to add employees on their own?
-Yes but we haven't found a way to enable that functionality yet, we only found a way to let all managers access all restaurants but that's not what we want.
-### 9. Do you also want per employee records and if so, what do you want from them exactly?
+### 5. Do you also want per employee records and if so, what do you want from them exactly?
 Yes we do, it would be nice if we could see how many hours they have worked in some time period and how many bills they have opened and closed.
-### 10. Why do the client cards take so long to make?
-The information of a customer is sent to our headquarters and each card is made with the customer's name on it and sent to the corresponding restaurant. It is quite costly and we would like to replace that with nameless cards which can be handed out after filling the form.
-### 11. So currently there is no way to add a customer to the database from a restaurant?
-No but we would really like to have that ability. Our waiters could quickly sign up customers and give them their cards within 5 minutes.
-### 12. Some countries that you operate in like Estonia also offer the ability to add client cards on their national ID card, are you interested in an option to add client cards like that too?
-Yes, we would definitely like to have that to save time and have less mess with the blank cards.
-### 13. Can a client card be used in other countries too?
-Yes, we want our client cards to work in all the restaurants in all the countries we operate in.
-### 14. Are there any changes you would like to have regarding ordering goods for restaurants?
-Yes, currently the goods are ordered by each manager by email but that means they have to also forward the emails to us and we have to manually enter all the information to our database to keep track of goods orders.
-### 15. You said you also want reports about groups of restaurants. How are the restaurants going to be grouped?
+### 6. You said you also want reports about groups of restaurants. How are the restaurants going to be grouped?
 Overall, we want geographical grouping and also an option to create our own groups.
-### 16. Would you also like to have records of what products are selling the most in each restaurant?
+### 7. Would you also like to have records of what products are selling the most in each restaurant?
 Yes, that is very important to us, we want to know what is selling well and what we should change.
-### 17. Do the restaurants offer any discounts to the employees?
+### 8.  Is the payment system the same in different countries?
+As far as we know, the differences are small and we'll have to get back to you on that later on.
+### 9. What do you do with the data you get from restaurant managements regarding monthly bonuses?
+We import the data from the spreadsheet into our database and add the corresponding sums to employee salaries every month.
+### 10. Do the restaurants offer any discounts to the employees?
 Other than the normal client card, no.
+### 11. Why do the client cards take so long to make?
+The information of a customer is sent to our headquarters and each card is made with the customer's name on it and sent to the corresponding restaurant. It is quite costly and we would like to replace that with nameless cards which can be handed out after filling the form.
+### 12. So currently there is no way to add a customer to the database from a restaurant?
+No but we would really like to have that ability. Our waiters could quickly sign up customers and give them their cards within 5 minutes.
+### 13. Some countries that you operate in like Estonia also offer the ability to add client cards on their national ID card, are you interested in an option to add client cards like that too?
+Yes, we would definitely like to have that to save time and have less mess with the blank cards.
+### 14. Can a client card be used in other countries too?
+Yes, we want our client cards to work in all the restaurants in all the countries we operate in.
+### 15. Are there any changes you would like to have regarding ordering goods for restaurants?
+Yes, currently the goods are ordered by each manager by email but that means they have to also forward the emails to us and we have to manually enter all the information to our database to keep track of goods orders.
+### 16. How do you remove and add employees to restaurants?
+We get emails from the managers with requests to add and remove employees and then we add them to the database through a simple form.
+### 17. Should managers be able to add employees on their own?
+Yes but we haven't found a way to enable that functionality yet, we only found a way to let all managers access all restaurants but that's not what we want.
 ### 18. Have you ever had the need to give another employee access to one specific page but without upgrading his account?
 Yes it has happened a few times, but our current system does not support it.
 ### 19. What operating systems do your terminals mainly use?
