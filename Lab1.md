@@ -45,24 +45,24 @@ We have keycards which we use for validation.
 I will verify myself at the start of the shift and I will press a button, which will start logging from that point.
 ### 2. If another logging cycle is active from a previous head waiter, what should happen?
 It should be closed and be overwritten by mine.
-### 3. Do you make reservations? if so, how do you receive them?
-Yes we do. People call us, send us email or come here. 
-### 4. Are there any limitations for one reservation (eg. number of tables/people, time)?
-There are no limits for reservations.
-### 5. In what terms the reservation can be cancelled?
-Reservations of more than three tables must be cancelled before the day of reservation.
-### 6. Are there any benefits with client card other than 10% discount?
-Currently no.
-### 7. Can people preorder and make reservations beforehand? If so, how are those bills handled?
-Yes, people sometimes call us to order ahead, we just write it up right now since our system does not let us insert future bills.
-### 8. How would you like preordering and reservations to work with the new system?
-It would be nice if we could insert them like normal bills but also set a starting time of when they're due and they shouldn't be shown until the time is near. Also it would be really cool if there was a picture of the restaurant with tables and we could click on them to make reservations for some time period.
-### 9. Would you like to see an overview of reservations?
-Yes, there should be a subsection in the service terminal that shows all the reservations and its details.
-### 10. How would you like to send information of the promotions to the clients?
-Right now it's quite annoying to write a separate e-mail for every advertisement. It would be nice if there was a template or something for that, so it doesn't take that much time.
-### 11. When waiters withdraw or deposit cash into the register, is it recorded, who withdrew/deposited?
+### 3. When waiters withdraw or deposit cash into the register, is it recorded, who withdrew/deposited?
 No it's not, but we would like to have that function with our new system.
+### 4. Do you make reservations? if so, how do you receive them?
+Yes we do. People call us, send us email or come here. 
+### 5. Are there any limitations for one reservation (eg. number of tables/people, time)?
+There are no limits for reservations.
+### 6. In what terms the reservation can be cancelled?
+Reservations of more than three tables must be cancelled before the day of reservation.
+### 7. Would you like to see an overview of reservations?
+Yes, there should be a subsection in the service terminal that shows all the reservations and its details.
+### 8. Can people preorder and make reservations beforehand? If so, how are those bills handled?
+Yes, people sometimes call us to order ahead, we just write it up right now since our system does not let us insert future bills.
+### 9. How would you like preordering and reservations to work with the new system?
+It would be nice if we could insert them like normal bills but also set a starting time of when they're due and they shouldn't be shown until the time is near. Also it would be really cool if there was a picture of the restaurant with tables and we could click on them to make reservations for some time period.
+### 10. Are there any benefits with client card other than 10% discount?
+Currently no.
+### 11. How would you like to send information of the promotions to the clients?
+Right now it's quite annoying to write a separate e-mail for every advertisement. It would be nice if there was a template or something for that, so it doesn't take that much time.
 ### 12. Are you also in charge of making sure waiters keep their schedule?
 Yes I am, I make the weekly timetables for them.
 ### 13. How does the timetable work currently?
@@ -74,6 +74,7 @@ It would be best if i could change it afterwards.
 ### 16. Should there be a view for actual working hours and overtime in the service terminal?
 Yes, it would be easier for me to calculate paychecks.
 ### 17. Would you like to have an automatic system to put the timetable together or would you like to do it manually?
+
 
 ### 18.
 ### 19.
