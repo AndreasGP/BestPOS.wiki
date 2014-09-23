@@ -85,8 +85,7 @@ Yes, it would be easier for me to calculate paychecks.
 Yes, every month I create a spreadsheet of our payments history.
 ### 19. Has it ever happened that due to something unexpected you have had to let someone else take your user role?
 Yes, I have been sick a few times and it has been hard to find a replacement for the mean time since the waiters don't have access to the features that I do.
-### 20. How would you like to handle replacements?
-Manager should be able to give other waiters temporary access.
+### 20.
 ## Manager
 ### 1. How does your customer feedback system work currently?
 At the moment, customers are asked for direct feedback by the waiters or they can give their feedback at the counter. 
@@ -125,7 +124,7 @@ It would be nice if I could also manually change the quantities of materials in 
 ### 18. Do the restaurants offer any discounts to the employees?
 Other than the normal client card, no.
 ### 19. Do you need daily reports on employee performance? If so, what should it contain?
-Yes, that would be nice, I would like to see how long they worked and how many tables they served. 
+Yes, that would be nice, i would like to see how long they worked and how many tables they served
 ### 20.
 ## Administrator
 ### 1. What kind of data do you need about each restaurant?
