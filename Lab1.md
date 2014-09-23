@@ -153,9 +153,9 @@ Yes, that is very important to us, we want to know what is selling well and what
 Other than the normal client card, no.
 ### 18. Have you ever had the need to give another employee access to one specific page but without upgrading his account?
 Yes it has happened a few times, but our current system does not support it.
-### 19. What software do your terminals mainly use?
+### 19. What operating systems do your terminals mainly use?
 Some run on Windows XP and 7, some run on Linux.
-### 20.
+### 20. 
 # 50 Functionality requirements
 1. Service terminal web user interface (WebUI from now) should have a header bar with tabs - one for overview of open bills, one per active waiter and one for order history.
 2. WebUI overview should show each active bill and when clicked on, it should take the user to a more detailed view with ordered items, waiter's name and table.
