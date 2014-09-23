@@ -38,7 +38,8 @@ Chefs can see what has been ordered. Also, waiters can see if an order is ready.
 No, waiters have to keep track on their own.
 ### 19. How do you handle cash payments?
 We carry change with us in a belt bag. Once our shift ends, belt gets full or we need more change, we go deposit or withdraw cash from the main terminal.
-### 20. 
+### 20. Is the tax included in the bill?
+Yes, tax must be shown on the bill.
 ## Head waiter
 ### 1. How should cash register logging work?
 I will verify myself at the start of the shift and I will press a button, which will start logging from that point.
