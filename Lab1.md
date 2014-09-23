@@ -85,7 +85,8 @@ Yes, it would be easier for me to calculate paychecks.
 Yes, every month I create a spreadsheet of our payments history.
 ### 19. Has it ever happened that due to something unexpected you have had to let someone else take your user role?
 Yes, I have been sick a few times and it has been hard to find a replacement for the mean time since the waiters don't have access to the features that I do.
-### 20.
+### 20. How would you like to handle replacements?
+Manager should be able to give other waiters temporary access.
 ## Manager
 ### 1. How does your customer feedback system work currently?
 At the moment, customers are asked for direct feedback by the waiters or they can give their feedback at the counter. 
@@ -121,8 +122,10 @@ At the moment we communicate with them via email, but it would be nice to have a
 Well, we just keep an eye on the storage room and make sure nothing runs out, though it would be nice if storage amounts would be automatically increased and deducted based on completed bills and warehouse orders.
 ### 17. I understand accidents do happen and the amounts of materials won't be exact, how should this be handled?
 It would be nice if I could also manually change the quantities of materials in case automation goes off-track.
-### 18.
-### 19.
+### 18. Do the restaurants offer any discounts to the employees?
+Other than the normal client card, no.
+### 19. Do you need daily reports on employee performance? If so, what should it contain?
+Yes, that would be nice, I would like to see how long they worked and how many tables they served. 
 ### 20.
 ## Administrator
 ### 1. What kind of data do you need about each restaurant?
@@ -143,8 +146,8 @@ Yes, that is very important to us, we want to know what is selling well and what
 As far as we know, the differences are small and we'll have to get back to you on that later on.
 ### 9. What do you do with the data you get from restaurant managements regarding monthly bonuses?
 We import the data from the spreadsheet into our database and add the corresponding sums to employee salaries every month.
-### 10. Do the restaurants offer any discounts to the employees?
-Other than the normal client card, no.
+### 10. What currencies should the system support?
+Currently only euros but it should be possible to add another currency later.
 ### 11. Why do the client cards take so long to make?
 The information of a customer is sent to our headquarters and each card is made with the customer's name on it and sent to the corresponding restaurant. It is quite costly and we would like to replace that with nameless cards which can be handed out after filling the form.
 ### 12. So currently there is no way to add a customer to the database from a restaurant?
