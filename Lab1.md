@@ -210,6 +210,7 @@ Some run on Windows XP and 7, some run on Linux.
 3. Must prevent concurrent modification of data by multiple employees at once during busy hours.
 4. If the software crashes, it should be easily and quickly rebootable.
 5. The system should run on both Windows and Linux.
+
 # 5 usability requirements
 1. There should be a waiter's user interface for each restaurant which can be open at the same time at multiple locations and updated real time.
 2. The waiter's interface should be simple and very fast to use since they are very busy.
