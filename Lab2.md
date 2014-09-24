@@ -18,4 +18,12 @@ Waiter
 10. Client leaves
 
 ### Extensions
-a. 
+8.-9.
+a. Client wants to split a bill
+1. Waiter splits the bill accordingly in the service terminal
+2. Clients make payments
+3. Waiter closes the bill once all payments are done
+b. Client wants to leave the bill opened
+1. Client makes more orders
+2. Client makes a payment once he wants to leave
+3. Waiter closes the bill
