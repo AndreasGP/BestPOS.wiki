@@ -15,4 +15,5 @@ Waiter
 8. Client makes a payment
 9. Waiter closes the bill
 10. Client leaves
+
 ### Extensions
