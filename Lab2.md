@@ -1,5 +1,6 @@
 # Requirements Specification
-## Billing
+### Use case:
+Billing
 ### Preconditions
 Waiter has access to a billing interface from which he can create new bills.
 Orderable items exist in the database
@@ -18,3 +19,4 @@ Waiter
 10. Client leaves
 
 ### Extensions
+a. 
