@@ -1,5 +1,6 @@
 # Requirements Specification
 ## Use case: Billing
+###TODO: Removing ingredients from order
 ### Preconditions
 Waiter has access to a billing interface from which he can create new bills.
 Orderable items exist in the database
@@ -28,3 +29,11 @@ b. Client wants to leave the bill opened
   1. Client makes more orders
   2. Client makes a payment once he wants to leave
   3. Waiter closes the bill
+
+## Use case: Ordering from warehouse
+
+## Use case: Client feedback and bonuses
+
+## Use case: Restaurant reports
+
+## Use case: Patron email service
