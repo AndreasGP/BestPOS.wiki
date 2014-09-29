@@ -34,7 +34,11 @@ c. Client wants to remove an ingredient from their order
   1.
 
 ## Use case: Ordering from warehouse
-
+### Preconditions
+Storage quantities are logged and available to the staff.
+Managers and head waiters have an interface to view stock and to order from suppliers.
+Suppliers are inserted into the database.
+Items are inserted into the database.
 ### Main success scenario
 1. Manager/head waiter is alerted that the quantity of an item is low in their storage
 2. Manager/head waiter opens an interface to order more
