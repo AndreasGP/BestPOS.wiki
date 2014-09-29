@@ -30,7 +30,20 @@ b. Client wants to leave the bill opened
   2. Client makes a payment once he wants to leave
   3. Waiter closes the bill
 
+c. Client wants to remove an ingredient from their order
+  1.
+
 ## Use case: Ordering from warehouse
+
+### Main success scenario
+1. Manager/head waiter is alerted that the quantity of an item is low in their storage
+2. Manager/head waiter opens an interface to order more
+3. Manager/head waiter enters a quantity and chooses a supplier
+4. Manager/head waiter sends the order
+5. Order is sent via email to the supplier and set to 'ordered' status.
+6. Order is verified by the supplier
+7. Order is delivered to the restaurant
+8. Manager/head waiter closes the offer by setting it to 'delivered' status.
 
 ## Use case: Client feedback and bonuses
 
