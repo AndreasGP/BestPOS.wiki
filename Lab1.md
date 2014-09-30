@@ -81,6 +81,7 @@ It would be best if i could change it afterwards.
 ### 16. Should there be a view for actual working hours and overtime in the service terminal?
 Yes, it would be easier for me to calculate paychecks.
 ### 17. Would you like to have an automatic system to put the timetable together or would you like to do it manually?
+It should be put together automatically but it should be manually editable later.
 ### 18. Do you create any reports yourself?
 Yes, every month I create a spreadsheet of our payments history.
 ### 19. Has it ever happened that due to something unexpected you have had to let someone else take your user role?
