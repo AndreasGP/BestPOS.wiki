@@ -75,26 +75,14 @@ Manager or Head Waiter
 Waiters are inserted into the database.
 Manager and administrator have an interface to view bonuses.
 ### Primary actor
-Client
+Manager
 ### Participating actors
-Waiter, Manager, Administrator
+Waiter, Administrator
 ### Main success scenario
-1. Client finishes their meal
-2. Waiter lets the client pay for their meal
-3. Waiter offers the client to leave feedback
-4. Client agrees
-5. Client inputs a rating of 1 to 10 on a remote.
-6. The rating is added to the restaurant database with time, waiter id and rating
-7. At end of each month, bonuses are calculated based on number of tables served and feedback
-8. Manager reviews generated bonuses
-9. Manager sends generated bonuses to administrator
-10. Bonuses are added to salaries.
-
-### Extensions
-1. Client finishes their meal
-2. Waiter lets the client pay for their meal
-3. Waiter offers the client to leave feedback
-4. Client refuses
+1. At end of each month, managers calculate bonuses for staff based on number of tables served and feedback
+2. Manager reviews generated bonuses
+3. Manager sends generated bonuses to administrator
+4. Bonuses are added to salaries.
 
 ## Use case: Restaurant reports
 ### Preconditions
