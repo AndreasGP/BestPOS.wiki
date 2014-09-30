@@ -128,7 +128,7 @@ Head waiter
 
 ### Extensions
 There are no weekly offers for certain week.
-1. No email is sent
+  1. No email is sent
 
 **Requires:**
 Disabling automated process before that week so no email is sent.
