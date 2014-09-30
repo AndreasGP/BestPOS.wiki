@@ -6,6 +6,8 @@ Waiter has access to a billing interface from which he can create new bills.
 Orderable items exist in the database
 ### Primary actor
 Waiter
+### Participating actors
+Client
 ### Main success scenario
 1. Client arrives
 2. Client places order
@@ -51,7 +53,7 @@ Managers and head waiters have an interface to view stock and to order from supp
 Suppliers are inserted into the database.
 Items are inserted into the database.
 ### Primary actor
-Manager, Head Waiter
+Manager or Head Waiter
 ### Main success scenario
 1. Manager/head waiter is alerted that the quantity of an item is low in their storage
 2. Manager/head waiter opens an interface to order more
@@ -68,7 +70,9 @@ Remotes send client feedback to restaurant database.
 Waiters are inserted into the database.
 Manager and administrator have an interface to view bonuses.
 ### Primary actor
-Waiter
+Client
+### Participating actors
+Waiter, Manager, Administrator
 ### Main success scenario
 1. Client finishes their meal
 2. Waiter lets the client pay for their meal
@@ -87,7 +91,7 @@ There is a database for sales data.
 Restaurants and restaurant groups are inserted to database.
 Reports are generated using template.
 ### Primary actor
-Administration
+Administrator
 ### Main success scenario
 1. Restaurants log their sales and employees activity
 2. Administration selects a restaurant/restaurant group
@@ -101,6 +105,8 @@ A client has opened a client card in the restaurant chain
 Client's email address is correct
 Head waiter has entered weekly offers
 An email template has been defined
+### Primary actor
+???
 ### Main success scenario
 1. Automated process autoexecutes every 7 days.
 2. Process generates an email based on the template and weekly offers.
