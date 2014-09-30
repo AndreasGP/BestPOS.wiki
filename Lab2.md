@@ -1,6 +1,5 @@
 # Use cases
 ## Use case: Billing
-###TODO: Removing ingredients from order
 ### Preconditions
 Waiter has access to a billing interface from which he can create new bills.
 Orderable items exist in the database
