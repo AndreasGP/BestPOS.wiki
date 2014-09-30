@@ -50,6 +50,8 @@ Storage quantities are logged and available to the staff.
 Managers and head waiters have an interface to view stock and to order from suppliers.
 Suppliers are inserted into the database.
 Items are inserted into the database.
+### Primary actor
+Manager, Head Waiter
 ### Main success scenario
 1. Manager/head waiter is alerted that the quantity of an item is low in their storage
 2. Manager/head waiter opens an interface to order more
@@ -65,6 +67,8 @@ Items are inserted into the database.
 Remotes send client feedback to restaurant database.
 Waiters are inserted into the database.
 Manager and administrator have an interface to view bonuses.
+### Primary actor
+Waiter
 ### Main success scenario
 1. Client finishes their meal
 2. Waiter lets the client pay for their meal
@@ -82,6 +86,8 @@ Manager and administrator have an interface to view bonuses.
 There is a database for sales data.
 Restaurants and restaurant groups are inserted to database.
 Reports are generated using template.
+### Primary actor
+Administration
 ### Main success scenario
 1. Restaurants log their sales and employees activity
 2. Administration selects a restaurant/restaurant group
