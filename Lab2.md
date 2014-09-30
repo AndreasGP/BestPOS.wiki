@@ -30,10 +30,19 @@ b. Client wants to leave the bill opened
   2. Client makes a payment once he wants to leave
   3. Waiter closes the bill
 
-c. Client wants to remove an ingredient from their order
-  1.
+2.-3.<p>
+a. Client wants to remove an ingredient from their order
+  1. Client places order
+  2. Client wants to remove an ingredient from their order
+  3. Waiter lets the chef know what to exclude from the dish
 
-d. Client wishes to leave feedback on the waiter
+9.-10.<p>
+a. Client wishes to leave feedback on the waiter
+  1. Waiter closes the bill
+  2. Client wished to leave feedback
+  3. Waiter brings a small electronic device to rate the service
+  4. Client rates the service on scale from 1 to 10
+  5. Client leaves
 
 ## Use case: Ordering from warehouse
 ### Preconditions
