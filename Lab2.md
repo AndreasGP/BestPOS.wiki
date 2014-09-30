@@ -32,12 +32,18 @@ b. Client wants to leave the bill opened
   3. Waiter closes the bill
 
 2.-3.<p>
+**Requires:**
+All items are in the database with their corresponding ingredients.
 a. Client wants to remove an ingredient from their order
   1. Client places order
   2. Client wants to remove an ingredient from their order
   3. Waiter lets the chef know what to exclude from the dish
 
 9.-10.<p>
+**Requires:**
+A remote to send feedback to the restaurant database.
+Waiters are defiend in the restaurant database.
+
 a. Client wishes to leave feedback on the waiter
   1. Waiter closes the bill
   2. Client wished to leave feedback
@@ -63,9 +69,9 @@ Manager or Head Waiter
 7. Order is delivered to the restaurant
 8. Manager/head waiter closes the offer by setting it to 'delivered' status.
 
-## Use case: Client feedback and bonuses
+## Use case: Bonuses calculation
 ### Preconditions
-Remotes send client feedback to restaurant database.
+
 Waiters are inserted into the database.
 Manager and administrator have an interface to view bonuses.
 ### Primary actor
