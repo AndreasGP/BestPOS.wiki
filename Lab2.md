@@ -1,4 +1,4 @@
-# Requirements Specification
+# Use cases
 ## Use case: Billing
 ###TODO: Removing ingredients from order
 ### Preconditions
@@ -82,3 +82,11 @@ An email template has been defined
 1. Automated process autoexecutes every 7 days.
 2. Process generates an email based on the template and weekly offers.
 3. Generated email is sent to clients.
+
+# Class model
+
+
+# Project plan
+Plan:
+https://docs.google.com/spreadsheets/d/18Bgt5EDWyNFuso956DWBRbRM-pJPsJG7fnwb7YFUoEg/edit?usp=sharing
+We got 452 hours in total, which is roughly equal 3 months of full time work for 1 person or 3 weeks for a team of 4, taking into account that some tasks will most likely take a while longer due to low level of expertise, that initial work can't be done concurrently, the software is going to need to be tested and the fact, that I haven't met a single developer, who actually sits still for 8 hours a day and programs at full efficiency the whole time, it would be safe to say that in reality, it would take us around 3 or 4 months to finish the whole project(with current requirements). I think we would be able to do a initial release(73h P1 tasks + QA testing) after 1 month by November 1st 2014. P1 + P2 would probably take around 2 months and P3, P4 both adding another month to the development time.
