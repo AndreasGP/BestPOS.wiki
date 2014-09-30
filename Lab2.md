@@ -109,6 +109,8 @@ Administrator
 4. A report is generated
 5. Administration reviews the report
 
+
+
 ## Use case: Patron email service
 ### Preconditions
 A client has opened a client card in the restaurant chain.
