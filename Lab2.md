@@ -74,6 +74,7 @@ Manager or Head Waiter
 
 ### Extensions
 Manager/head waiter wants to change a sent order.
+
 **Requires:**
 Offer not set to delivered status
   1. Manager/head waiter accesses the order page
