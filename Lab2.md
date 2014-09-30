@@ -57,8 +57,10 @@ Storage quantities are logged and available to the staff.
 Managers and head waiters have an interface to view stock and to order from suppliers.
 Suppliers are inserted into the database.
 Items are inserted into the database.
+
 ### Primary actor
 Manager or Head Waiter
+
 ### Main success scenario
 1. Manager/head waiter is alerted that the quantity of an item is low in their storage
 2. Manager/head waiter opens an interface to order more
@@ -68,6 +70,7 @@ Manager or Head Waiter
 6. Order is verified by the supplier
 7. Order is delivered to the restaurant
 8. Manager/head waiter closes the offer by setting it to 'delivered' status.
+
 ### Extensions
 Manager/head waiter wants to change a sent order.
 **Requires:**
