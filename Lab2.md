@@ -113,7 +113,7 @@ An email template has been defined
 3. Generated email is sent to clients.
 
 # Class model
-https://api.genmymodel.com/projects/_bJ5YoD5QEeSn3ZXpVIPWYw/diagrams/_bJ5_sT5QEeSn3ZXpVIPWYw/jpeg
+
 
 # Project plan
 Plan:
