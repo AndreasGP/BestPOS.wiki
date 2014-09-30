@@ -90,6 +90,12 @@ Waiter, Manager, Administrator
 9. Manager sends generated bonuses to administrator
 10. Bonuses are added to salaries.
 
+### Extensions
+1. Client finishes their meal
+2. Waiter lets the client pay for their meal
+3. Waiter offers the client to leave feedback
+4. Client refuses
+
 ## Use case: Restaurant reports
 ### Preconditions
 There is a database for sales data.
