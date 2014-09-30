@@ -33,6 +33,8 @@ b. Client wants to leave the bill opened
 c. Client wants to remove an ingredient from their order
   1.
 
+d. Client wishes to leave feedback on the waiter
+
 ## Use case: Ordering from warehouse
 ### Preconditions
 Storage quantities are logged and available to the staff.
@@ -50,7 +52,33 @@ Items are inserted into the database.
 8. Manager/head waiter closes the offer by setting it to 'delivered' status.
 
 ## Use case: Client feedback and bonuses
+### Main success scenario
+1. Client finishes their meal
+2. Waiter lets the client pay for their meal
+3. Waiter offers the client to leave feedback
+4. Client agrees
+5. Client inputs a rating of 1 to 10 on a remote.
+6. The rating is added to the restaurant database with time, waiter id and rating
+7. At end of each month, bonuses are calculated based on number of tables served and feedback
+8. Manager reviews generated bonuses
+9. Manager sends generated bonuses to administrator
+10. Bonuses are added to salaries.
 
 ## Use case: Restaurant reports
+### Main success scenario
+1. Restaurants log their sales and employees activity
+2. Administration selects a restaurant/restaurant group
+3. Administration chooses to generate a report
+4. A report is generated
+5. Administration reviews the report
 
 ## Use case: Patron email service
+### Preconditions
+A client has opened a client card in the restaurant chain
+Client's email address is correct
+Head waiter has entered weekly offers
+An email template has been defined
+### Main success scenario
+1. Automated process autoexecutes every 7 days.
+2. Process generates an email based on the template and weekly offers.
+3. Generated email is sent to clients.
