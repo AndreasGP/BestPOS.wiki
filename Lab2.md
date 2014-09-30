@@ -68,6 +68,14 @@ Manager or Head Waiter
 6. Order is verified by the supplier
 7. Order is delivered to the restaurant
 8. Manager/head waiter closes the offer by setting it to 'delivered' status.
+### Extensions
+Manager/head waiter wants to change a sent order.
+**Requires:**
+Offer not set to delivered status
+1. Manager/head waiter accesses the order page
+2. Manager/head waiter changes the order
+3. A notification is sent to the supplier
+
 
 ## Use case: Bonuses calculation
 ### Preconditions
