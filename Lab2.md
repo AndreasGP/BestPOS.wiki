@@ -109,8 +109,6 @@ Administrator
 4. A report is generated
 5. Administration reviews the report
 
-
-
 ## Use case: Patron email service
 ### Preconditions
 A client has opened a client card in the restaurant chain.
@@ -128,6 +126,7 @@ Head waiter
 
 ### Extensions
 There are no weekly offers for certain week.
+1. No email is sent
 
 **Requires:**
 Disabling automated process before that week so no email is sent.
