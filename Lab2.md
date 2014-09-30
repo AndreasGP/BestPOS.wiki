@@ -61,6 +61,10 @@ Items are inserted into the database.
 8. Manager/head waiter closes the offer by setting it to 'delivered' status.
 
 ## Use case: Client feedback and bonuses
+### Preconditions
+Remotes send client feedback to restaurant database.
+Waiters are inserted into the database.
+Manager and administrator have an interface to view bonuses.
 ### Main success scenario
 1. Client finishes their meal
 2. Waiter lets the client pay for their meal
@@ -74,6 +78,10 @@ Items are inserted into the database.
 10. Bonuses are added to salaries.
 
 ## Use case: Restaurant reports
+### Preconditions
+There is a database for sales data.
+Restaurants and restaurant groups are inserted to database.
+Reports are generated using template.
 ### Main success scenario
 1. Restaurants log their sales and employees activity
 2. Administration selects a restaurant/restaurant group
