@@ -76,9 +76,9 @@ Manager or Head Waiter
 Manager/head waiter wants to change a sent order.
 **Requires:**
 Offer not set to delivered status
-1. Manager/head waiter accesses the order page
-2. Manager/head waiter changes the order
-3. A notification is sent to the supplier
+  1. Manager/head waiter accesses the order page
+  2. Manager/head waiter changes the order
+  3. A notification is sent to the supplier
 
 
 ## Use case: Bonuses calculation
