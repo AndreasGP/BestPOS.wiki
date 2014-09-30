@@ -34,6 +34,7 @@ b. Client wants to leave the bill opened
 2.-3.<p>
 **Requires:**
 All items are in the database with their corresponding ingredients.
+
 a. Client wants to remove an ingredient from their order
   1. Client places order
   2. Client wants to remove an ingredient from their order
