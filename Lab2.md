@@ -124,6 +124,12 @@ Head waiter
 4. Process generates an email based on the template and weekly offers.
 5. Generated email is sent to clients.
 
+### Extensions
+There are no weekly offers for certain week.
+
+**Requires:**
+Disabling automated process before that week so no email is sent.
+
 # Class model
 https://api.genmymodel.com/projects/_bJ5YoD5QEeSn3ZXpVIPWYw/diagrams/_bJ5_sT5QEeSn3ZXpVIPWYw/jpeg
 
