@@ -90,12 +90,17 @@ Manager and administrator have an interface to view bonuses.
 ### Primary actor
 Manager
 ### Participating actors
-Waiter, Administrator
+Administrator
 ### Main success scenario
 1. At end of each month, managers calculate bonuses for staff based on number of tables served and feedback
 2. Manager reviews generated bonuses
 3. Manager sends generated bonuses to administrator
 4. Bonuses are added to salaries.
+### Extensions
+Feedback on somebody is only negative.
+
+1. Manager can set generated bonus of certain staff member to 0.
+2. Manager sends generated bonuses to administrator
 
 ## Use case: Restaurant reports
 ### Preconditions
