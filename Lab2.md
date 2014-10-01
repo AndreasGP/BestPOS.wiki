@@ -102,6 +102,9 @@ Feedback on somebody is only negative.
 1. Manager can set generated bonus of certain staff member to 0.
 2. Manager sends generated bonuses to administrator
 
+**Requires:**
+Ability to edit generated bonuses.
+
 ## Use case: Restaurant reports
 ### Preconditions
 There is a database for sales data.
@@ -115,6 +118,9 @@ Administrator
 3. Administration chooses to generate a report
 4. A report is generated
 5. Administration reviews the report
+
+### Extensions
+
 
 ## Use case: Patron email service
 ### Preconditions
