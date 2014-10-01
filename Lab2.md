@@ -96,6 +96,7 @@ Administrator
 2. Manager reviews generated bonuses
 3. Manager sends generated bonuses to administrator
 4. Bonuses are added to salaries.
+
 ### Extensions
 Feedback on somebody is only negative.
 
