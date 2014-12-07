@@ -29,10 +29,25 @@ Expected result: Item properties change modal window is opened for all the tappe
 
 ##Test case #2
 ###Related requirements: 
+When waiters create a bill, they should be able to choose a table to be attached to the bill.
 
-###Input:
+###Input: User clicks/taps on a view that shows the restaurant layout.
 
 ####Cases and expected results:
+`Case: User misclicks/taps and does not touch any tables. 
+Expected result: Nothing happens.`
+
+`Case: User clicks/taps on a table that has not been marked reserved or in use.
+Expected result: The table is selected and software progresses to the next screen.`
+
+`Case: User clicks/taps on a table that has been reserved.
+Expected result: A modal window alerts the user that the table has been reserved for time interval X to Y.`
+
+`Case: User clicks/taps on a table that is already in use by another active bill. 
+Expected result: A modal window alerts the user that the table is already marked in use by another bill and offers the choice to view that bill.`
+
+`Case: User clicks/taps on a button 'Do not attach bill to table'. 
+Expected result: No table is attached to the bill and software progresses to the next screen.`
 
 ##Test case #3
 ###Related requirements: 
