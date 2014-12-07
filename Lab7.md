@@ -51,6 +51,7 @@ Expected result: No table is attached to the bill and software progresses to the
 
 ##Test case #3
 ###Related requirements: 
+Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
 
 ###Input:
 
@@ -58,6 +59,7 @@ Expected result: No table is attached to the bill and software progresses to the
 
 ##Test case #4
 ###Related requirements: 
+Administrators should be able to give users special permissions to access certain pages, it should work by simply ticking a checkbox at an employee profile.
 
 ###Input:
 
@@ -65,7 +67,7 @@ Expected result: No table is attached to the bill and software progresses to the
 
 ##Test case #5
 ###Related requirements: 
-
+Waiters should be able to mark a meal delivered once it has been taken to a table.
 ###Input:
 
 ####Cases and expected results:
