@@ -1,4 +1,7 @@
-#Test cases
+#Task 1
+[Test plan](https://docs.google.com/spreadsheets/d/10cUKRaXIqcncnOBIXoXMhrWWi7TnEwrIpsco0w8xYtI/edit#gid=0)
+
+#Task 2
 ##Test case #1
 ###Related requirements: 
 Items should be able to be removed from a bill by pressing a X button and edited by double tapping on the item.
