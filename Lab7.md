@@ -56,9 +56,13 @@ Expected result: No table is attached to the bill and software progresses to the
 ###Related requirements: 
 Head waiters should have a view to create employee timetables. It should work like a weekly table, where employees can be dragged to an open shift.
 
-###Input:
+###Input: User drags a box with empolyee's name to the timetable.
 
 ####Cases and expected results:
+`Case: User drags the box to a shift that already has an assignee.
+Expected result: A modal window alerts the user that this shift already has an assignee and asks if the user wants to change the assignee.`
+`Case: User drags the box to a shift that doesn't have an assignee.
+Expected result: The box with a employees name is put to the timetable and the shift is assigned to the employee`
 
 ##Test case #4
 ###Related requirements: 
