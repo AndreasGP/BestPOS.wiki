@@ -101,7 +101,7 @@ Testing: measuring time it takes to complete different tasks.
 
 ###Performance requirements:
 `Requirement: The system should run on both Windows and Linux.`  
-Testing: We install the system on Windows and Linux devices and test all of the system's functionalities.
+Testing: We create multiple virtual machines with different specs and versions of Windows and Linux. Then try to install the system on each vm and check that all of the systems functionalities work properly.
 
 `Requirement: If the software crashes, it should be easily and quickly rebootable.`  
-Testing: Rebooting the system and measuring time.
+Testing: Rebooting the system large number of times and measure the average reboot time.
