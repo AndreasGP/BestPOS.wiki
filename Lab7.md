@@ -94,6 +94,7 @@ Expected result: A modal window asks if unckecking the checkbox was intetional.`
 #Task 3
 ###Usability requirements:
 `Requirement: The system should support multiple languages.
+
 Testing: Checking that each window is in selected language.
 
 `Requirement: The waiter's interface should be simple and very fast to use since they are very busy.
