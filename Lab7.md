@@ -125,4 +125,4 @@ Testing: Measuring time it takes to complete different tasks while simulating bu
 Testing: We create multiple virtual machines with different specs and versions of Windows and Linux. Then try to install the system on each VM and check that all of the systems functionalities work properly.`
 
 `Requirement: If the software crashes, it should be easily and quickly rebootable.  
-Testing: Rebooting the system large number of times and measure the average reboot time.`
+Testing: Rebooting the system large number of times and measure the average reboot time. Quick reboot would be 15 seconds for local restart and 1 minute for global restart (databases + global servers).`
