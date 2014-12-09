@@ -1,5 +1,5 @@
 #Task 1
-[Test plan](https://docs.google.com/spreadsheets/d/10cUKRaXIqcncnOBIXoXMhrWWi7TnEwrIpsco0w8xYtI/edit#gid=0)
+https://docs.google.com/spreadsheets/d/10cUKRaXIqcncnOBIXoXMhrWWi7TnEwrIpsco0w8xYtI/edit#gid=0
 
 #Task 2
 ##Test case #1
@@ -61,6 +61,7 @@ Head waiters should have a view to create employee timetables. It should work li
 ####Cases and expected results:
 `Case: User drags the box to a shift that already has an assignee.
 Expected result: A modal window alerts the user that this shift already has an assignee and asks if the user wants to change the assignee.`
+
 `Case: User drags the box to a shift that doesn't have an assignee.
 Expected result: The box with a employees name is put to the timetable and the shift is assigned to the employee`
 
@@ -68,13 +69,19 @@ Expected result: The box with a employees name is put to the timetable and the s
 ###Related requirements: 
 Administrators should be able to give users special permissions to access certain pages, it should work by simply ticking a checkbox at an employee profile.
 
-###Input:
+###Input: User (administrator) ticks a checkbox at an employee profile
 
 ####Cases and expected results:
+`Case: User checks a checkbox that hasn't been checked.
+Expected result: Employee has permission to access the page that was checked.`
+
+`Case: User checks a checkbox that has already been checked.
+Expected result: Employee loses its permission to access the page that was unchecked.`
 
 ##Test case #5
 ###Related requirements: 
 Waiters should be able to mark a meal delivered once it has been taken to a table.
+
 ###Input:
 
 ####Cases and expected results:
