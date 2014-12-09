@@ -92,3 +92,6 @@ Expected result: Checkbox becomes ticked.`
 Expected result: A modal window asks if unckecking the checkbox was intetional.`
 
 #Task 3
+###Usability requirements: 
+
+###Performance requirements: 
