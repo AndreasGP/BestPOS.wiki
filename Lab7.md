@@ -82,6 +82,11 @@ Expected result: Employee loses its permission to access the page that was unche
 ###Related requirements: 
 Waiters should be able to mark a meal delivered once it has been taken to a table.
 
-###Input:
+###Input: User checks a checkbox of an item on the open bill
 
 ####Cases and expected results:
+`Case: User checks a checkbox that hasn't been checked
+Expected result: Checkbox becomes ticked.`
+
+`Case: User checks a checkbox that has already been checked
+Expected result: A modal window asks if unckecking the checkbox was intetional.`
