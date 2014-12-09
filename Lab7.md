@@ -92,6 +92,16 @@ Expected result: Checkbox becomes ticked.`
 Expected result: A modal window asks if unckecking the checkbox was intetional.`
 
 #Task 3
-###Usability requirements: 
+###Usability requirements:
+'Requirement: The system should support multiple languages.
+'Testing: Checking that each window is in selected language.
 
-###Performance requirements: 
+'Requirement: The waiter's interface should be simple and very fast to use since they are very busy.
+'Testing: measuring time it takes to complete different tasks.
+
+###Performance requirements:
+`Requirement: The system should run on both Windows and Linux.
+`Testing: We install the system on Windows and Linux devices and test all of the system's functionalities.
+
+'Requirement: If the software crashes, it should be easily and quickly rebootable.
+'Testing: Rebooting the system and measuring time.
