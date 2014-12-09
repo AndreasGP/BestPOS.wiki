@@ -114,15 +114,15 @@ Expected result: Modal window asks you if you want to revert the changes.`
 
 #Task 3
 ###Usability requirements:
-`Requirement: The system should support multiple languages.`  
-Testing: Checking that each window is in selected language.
+`Requirement: The system should support multiple languages.  
+Testing: Checking that each window is in selected language. Also checking with native speakers to make sure everything is correct.`
 
-`Requirement: The waiter's interface should be simple and very fast to use since they are very busy.`  
-Testing: measuring time it takes to complete different tasks.
+`Requirement: The waiter's interface should be simple and very fast to use since they are very busy.  
+Testing: Measuring time it takes to complete different tasks while simulating busy day work. "Very fast" means that using the interface a simple order should not take more than 10 seconds to make and complex order no more than 30 seconds to make.`
 
 ###Performance requirements:
-`Requirement: The system should run on both Windows and Linux.`  
-Testing: We create multiple virtual machines with different specs and versions of Windows and Linux. Then try to install the system on each vm and check that all of the systems functionalities work properly.
+`Requirement: The system should run on both Windows and Linux.  
+Testing: We create multiple virtual machines with different specs and versions of Windows and Linux. Then try to install the system on each VM and check that all of the systems functionalities work properly.`
 
-`Requirement: If the software crashes, it should be easily and quickly rebootable.`  
-Testing: Rebooting the system large number of times and measure the average reboot time.
+`Requirement: If the software crashes, it should be easily and quickly rebootable.  
+Testing: Rebooting the system large number of times and measure the average reboot time.`
