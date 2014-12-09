@@ -90,3 +90,5 @@ Expected result: Checkbox becomes ticked.`
 
 `Case: User checks a checkbox that has already been checked
 Expected result: A modal window asks if unckecking the checkbox was intetional.`
+
+#Task 3
